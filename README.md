@@ -10,7 +10,11 @@ and the value of a single constant shift.
   (`dataset/sa_full/acoustics/`, `dataset/Test.csv`, …) and the committed
   reference artifacts (`out/*.csv`, `const_points.json`), which are **not**
   redistributed in this repository — so it does not run from a fresh clone.
-  Dependencies: `pip install -r requirements.txt`.
+  Dependencies: `pip install -r requirements.txt`. Run it from inside the
+  original project checkout (the directory holding `dataset/` and `out/`),
+  or point the `UW_ROOT` environment variable at that checkout. The only
+  randomness is the monthly bootstrap, seeded (`BOOT_SEED = 0`), so a run
+  with the same inputs is deterministic.
 
 ## Result in one line
 Using the three reported constant-prediction baselines (0.10 / 0.1494 / 0.25) we reverse-solve the hidden
