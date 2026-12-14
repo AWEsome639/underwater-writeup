@@ -1,0 +1,14 @@
+# WRITEUP-v3.pdf and uw_reproduce.ipynb are deliverables -- do not ignore
+# *.pdf or *.ipynb.
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~

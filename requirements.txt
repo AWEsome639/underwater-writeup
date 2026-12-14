@@ -1,0 +1,5 @@
+# uw_reproduce.ipynb imports; read_parquet additionally needs a parquet engine
+numpy
+pandas
+matplotlib
+pyarrow
