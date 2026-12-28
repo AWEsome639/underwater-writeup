@@ -4,6 +4,10 @@
   <img src="https://aka.doubaocdn.com/s/kMVnUauTYR" width="100%" alt="水面之下的多条叠加光波">
 </p>
 
+<p align="center">
+  <img src="https://aka.doubaocdn.com/s/95NNdAsUNQ" width="100%" alt="几层错开悬浮的水面，最下层波纹里一段泛薄荷绿光">
+</p>
+
 Bias, not variance: recovering the hidden target moments of added-vessel noise
 and the value of a single constant shift.
 
