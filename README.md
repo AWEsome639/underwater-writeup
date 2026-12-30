@@ -40,3 +40,11 @@ whether clipping or rounding accounts for the difference is not recorded) and ra
 0.7889 to **0.7950** (+0.0061). Note the notebook records a best public score of 0.795607712, which does not
 match 0.7950 at the shown precision, so the two figures appear to come from different submissions or rounding
 conventions and still need reconciling. The constant ceiling implied by the same moments is 1 - s_y = 0.7910.
+
+## 结论的适用边界
+
+- **成立的前提**：目标矩能从已报告的三个常数基线反解出来，且提交的只是一个常数平移。这时 d* 只取决于均值差，跟模型无关。
+- **不成立的地方**：一旦预测不再是一个常数，平移只改变均值，改不了逐点误差的结构，这条推论就不再等于最优。
+- **还悬着的一处**：正文写 +0.0061 到 0.7950，notebook 记 0.795607712，两个数还没对齐；差额来自哪次提交或哪种舍入，留给下一次核对。
+
+如果只是想快速看懂这篇论文：先读上面那一段，再读上面这张表——三条边界圈出结论能用在哪。
